@@ -1,4 +1,4 @@
-# Hi, I'm Ezekiel 👋
+# # Hi, I'm Ezekiel 👋
 
 Aspiring DevOps Engineer based in Abuja, Nigeria.
 
@@ -20,5 +20,5 @@ Aspiring DevOps Engineer based in Abuja, Nigeria.
 
 ## Connect with me
 
-- LinkedIn: [your-full-linkedin-link-here](http://www.linkedin.com/in/ezekieljohn-7lk-jtb)
+- LinkedIn: www.linkedin.com/in/ezekieljohn-7lk-jtb
 
