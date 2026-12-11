@@ -12,7 +12,7 @@ DevOps and cloud.
 - Next: AWS, Terraform, DevSecOps
 
 ## What I'm building
-- [my-devops-app](https://github.com/Ezekjohn-DevOps/my-devops-app): a small
+- [my-devops-app](https://github.com/Ezekjohn-DevOps/My-DevOps-App): a small
   Flask app that I use to practice the full delivery process (Git, Docker,
   CI/CD, and later cloud deployment). Work in progress.
 
